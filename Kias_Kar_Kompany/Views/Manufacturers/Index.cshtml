@@ -1,0 +1,41 @@
+﻿@model IEnumerable<Kias_Kar_Kompany.Models.Manufacturer>
+
+@{
+    ViewData["Title"] = "Index";
+}
+
+<h1>Index</h1>
+
+<p>
+    <a asp-action="Create">Create New</a>
+</p>
+<table class="table table-hover align-middle" data-bs-theme="dark">
+    <thead class="table-dark">
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.Manufacturer_Name)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Manufacturer_Country)
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model) {
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.Manufacturer_Name)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Manufacturer_Country)
+            </td>
+            <td>
+                <a asp-action="Edit" asp-route-id="@item.ManufacturerId" class="btn btn-sm btn-outline-primary"><i class="fas fa-edit"></i> Edit</a>
+                <a asp-action="Details" asp-route-id="@item.ManufacturerId" class="btn btn-sm btn-outline-info"><i class="fas fa-info-circle"></i> Details</a>
+                <a asp-action="Delete" asp-route-id="@item.ManufacturerId" class="btn btn-sm btn-outline-danger"><i class="fas fa-trash-alt"></i> Delete</a>
+            </td>
+        </tr>
+}
+    </tbody>
+</table>
