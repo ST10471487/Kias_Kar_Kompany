@@ -30,6 +30,13 @@ The application uses Entity Framework Core with the following connection string 
 - `/Manufacturers`
 - `/Dealerships`
 
+## Screenshots
+
+<img width="1919" height="948" alt="Screenshot 2026-04-19 102947" src="https://github.com/user-attachments/assets/2f3d26b4-9f77-4c46-85dc-0f93cbf8e2dd" />
+<img width="1919" height="948" alt="Screenshot 2026-04-19 102959" src="https://github.com/user-attachments/assets/e4bdf875-b391-4fb2-b9d0-06642e261f9c" />
+<img width="1919" height="944" alt="Screenshot 2026-04-19 103326" src="https://github.com/user-attachments/assets/16a5ac70-ecb1-4c09-86fa-7e3ae0f98418" />
+
+
 ## Notes
 
 - The app is built as an MVC project.
